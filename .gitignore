@@ -1,0 +1,12 @@
+# Artefatos de build e ambiente (não versionados)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+dist_protegido/
+ofuscado/
+installer_output/
+.pytest_cache/
+*.log

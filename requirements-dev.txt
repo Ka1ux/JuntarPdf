@@ -1,0 +1,5 @@
+# Dependências só de desenvolvimento (não entram no .exe).
+-r requirements.txt
+pytest~=9.1
+pytest-qt~=4.5
+pyinstaller~=6.11
